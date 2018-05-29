@@ -1,3 +1,4 @@
-1. Análisis
-    1. Análisis de problemática
-    2. Propuesta de solución
+1. Introducción
+    1. Descripción del problema
+    2. Marco teórico
+    3.Propuesta de solución
