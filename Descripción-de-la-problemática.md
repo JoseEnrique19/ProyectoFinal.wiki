@@ -1,0 +1,1 @@
+Los pacientes del IMSS olvidan la fecha en cual se les a citado o se les olvida la hora en cual deben presentarse a su cita.
