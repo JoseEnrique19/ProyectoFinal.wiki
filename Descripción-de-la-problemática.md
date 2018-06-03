@@ -1,1 +1,3 @@
-Los pacientes del IMSS olvidan la fecha en cual se les a citado o se les olvida la hora en cual deben presentarse a su cita.
+# Actividades en la vida diaria.
+Las personas al día tienen muchas tareas por realizar y cada mañana al despertar agenda de manera rápida todas estas actividades que consistirán en todo el día y antes de que finalice el día, ya piensan en las posibles actividades del día siguiente o fechas que están por llegar. 
+Sin embargo... de tantas actividades que se llegan a pensar, surgen improvistos y las personas no llegan a cumplir todas sus actividades ya que pueden olvidar porque no son muy importantes y se dan el lujo de dejarlas a ultima hora, o porque las tareas anteriores se extendieron mas o hicieron otras cosas adicionales y su día no alcanzo para cubrir las actividades esperadas.
