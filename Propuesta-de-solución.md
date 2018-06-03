@@ -1,6 +1,6 @@
 _Descripción_
 
-_Diferenciador _
+_Diferenciador_
 
 _Validación de la idea_
 
