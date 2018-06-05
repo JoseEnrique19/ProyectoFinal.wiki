@@ -1,6 +1,6 @@
 _Descripción_
 
-Se propone realizar una aplicación móvil para sistemas Android, cual tenga la función de administrar todas las tareas que el usuario deba realizar en ciertos tiempos, con la finalidad de que los usuarios puedan tener control de dichas actividades diarias o proyectos en especifico.
+Se propone realizar una aplicación móvil para sistemas Android, el cual tenga la función de administrar todas las tareas que el usuario deba realizar en ciertos tiempos, con la finalidad de que puedan tener control de actividades diarias o proyectos en especifico.
 
 _Diferenciador_
 
@@ -14,7 +14,7 @@ Encuestas de "Agenda de actividades"
 
 _Objetivo_
 
-Innovar la manera de organizar actividades de las personas en base a la metodología Kanban y una agenda electrónica para que los usuarios estén satisfechos de cumplir sus actividades de manera correcta
+Innovar la manera de organizar actividades de las personas en base a la metodología Kanban y una agenda electrónica para que los usuarios puedan cumplir sus actividades de manera correcta
 
 _Metas_
 
