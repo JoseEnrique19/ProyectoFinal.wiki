@@ -8,8 +8,8 @@ Existe una aplicación cual permite la comunicación entre laboratorio y medico 
 
 _Validación de la idea_
 
-Encuestas de "Agenda de actividades"
-(https://docs.google.com/forms/d/1Q48dl3m0kRADB65QGPxqeHmHz5hWhyKxP35yz7hIu9U/edit#responses)
+Encuestas de "DIAGNÓSTICOS MÉDICOS"
+(https://docs.google.com/forms/d/1zXOFmjHP_3HaGdqWcwI_0VhLE2GXVRxhepcmEhsX8U0/edit)
 
 _Objetivo_
 
