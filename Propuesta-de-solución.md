@@ -1,11 +1,10 @@
 _Descripción_
 
-Se propone realizar una aplicación móvil para sistemas Android, el cual tenga la función de administrar todas las tareas que el usuario deba realizar en ciertos tiempos, con la finalidad de que puedan tener control de actividades diarias o proyectos en especifico.
+Se propone realizar un sistema para agilizar el proceso de diagnostico que se da entre medico y paciente cuando el medico requiere dar un diagnostico después de unos análisis enviados a realizar.
 
 _Diferenciador_
 
-Existen varias aplicaciones móviles que brindan este servicio de administrar las tareas de los usuarios, sin embargo, nuestra aplicación se basara en la metodología Kanban, con la cual permitirá a los usuarios ver el proceso de realización de sus actividades en tiempo real para que así tengan esas satisfacción de  saber que han cumplido con una meta (tarea) diaria
-Por otra parte, se propondrá el agregar ubicaciones en tiempo real de las actividades, por ejemplo (si el usuario se encuentra en casa y su actividad a realizar es en su oficina, la aplicaron notificara con tiempo que su actividad esta próxima a empezar y debe transportarse para realizarla)
+Existe una aplicación cual permite la comunicación entre laboratorio y medico sobre análisis que el medico necesite de sus pacientes, sin embargo no existe un método similar para la comunicación entre paciente y medico. Para poder agilizar el proceso de medico y paciente entrara nuestra aplicación
 
 _Validación de la idea_
 
@@ -14,9 +13,10 @@ Encuestas de "Agenda de actividades"
 
 _Objetivo_
 
-Innovar la manera de organizar actividades de las personas en base a la metodología Kanban y una agenda electrónica para que los usuarios puedan cumplir sus actividades de manera correcta
+Innovar la manera de comunicación entre medico y paciente cuando existen análisis de por medio y un seguimiento de estos.
 
 _Metas_
 
-1. Facilitar la organización y realización de actividades de las personas que cuentan con smartphone.
-1. Ser una de las principales opciones de agendas para las personas que les gusta ser organizadas en sus tiempos y actividades.
+Realizar diagnósticos mas rápido sin la necesidad de que el paciente visite a su medico.
+Facilitar la toma de decisiones en la recitación de medicamentos y cuidados a los pacientes con enfermedades crónicas.
+
