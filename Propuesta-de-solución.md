@@ -1,22 +1,11 @@
 _Descripción_
-
-Se propone realizar un sistema para agilizar el proceso de diagnostico que se da entre medico y paciente cuando el medico requiere dar un diagnostico después de unos análisis enviados a realizar.
-
-_Diferenciador_
-
-Existe una aplicación cual permite la comunicación entre laboratorio y medico sobre análisis que el medico necesite de sus pacientes, sin embargo no existe un método similar para la comunicación entre paciente y medico. Para poder agilizar el proceso de medico y paciente entrara nuestra aplicación
-
-_Validación de la idea_
-
-Encuestas de "DIAGNÓSTICOS MÉDICOS"
-(https://docs.google.com/forms/d/1zXOFmjHP_3HaGdqWcwI_0VhLE2GXVRxhepcmEhsX8U0/edit)
+Se propone realizar una aplicación móvil para que los estudiantes de la la licenciatura de salud reproductiva puedan documentar su experiencia clínica durante sus estudios y entrenamiento de una manera más rápida, donde el docente podrá escribir su comentario de acuerdo a lo que haya realizado el alumno y finalmente firmando su práctica, 
+así como la realización de una página web para que la doctora pueda hacer la revisión de los alumnos en tiempo real. 
 
 _Objetivo_
-
-Innovar la manera de comunicación entre medico y paciente cuando existen análisis de por medio y un seguimiento de estos.
+Agilizar el proceso de las revisiones de cada alumno y así poder asignarlos a la mejor área de acuerdo a las practicas que les hacen falta.
 
 _Metas_
-
-Realizar diagnósticos mas rápido sin la necesidad de que el paciente visite a su medico.
-Facilitar la toma de decisiones en la recitación de medicamentos y cuidados a los pacientes con enfermedades crónicas.
+Realizar la revisión de la documentación de cada alumno por los docentes y la doctora más rápido.
+Facilitar la asignación de las diferentes áreas del hospital para los alumnos de acuerdo a las prácticas realizadas.
 
