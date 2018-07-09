@@ -1,7 +1,7 @@
 _Descripción_
 
-Se propone realizar una aplicación móvil para que los estudiantes de la la licenciatura de salud reproductiva puedan documentar su experiencia clínica durante sus estudios y entrenamiento de una manera más rápida, donde el docente podrá escribir su comentario de acuerdo a lo que haya realizado el alumno y finalmente firmando su práctica, 
-así como la realización de una página web para que la doctora pueda hacer la revisión de los alumnos en tiempo real. 
+Realizar una aplicación móvil para que los estudiantes de la la licenciatura de salud reproductiva puedan documentar su experiencia clínica durante sus estudios y entrenamiento de una manera más rápida, donde el docente podrá escribir su comentario de acuerdo a lo que haya realizado el alumno y finalmente sea firmada su práctica
+Tambén realizar una página web para que la doctora pueda hacer la revisión de los alumnos en tiempo real. 
 
 _Objetivo_
 
