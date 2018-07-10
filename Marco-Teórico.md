@@ -1,21 +1,12 @@
-Hoy en día existen demasiadas aplicaciones para smartphones que sustituyen a la agenda tradicional de papel, incluso muchos ya la tienen de fábrica y eso para aumentar la productividad de los usuarios y facilitar la administración de sus actividades y tiempos.
+La tecnología en al actualidad juega un importante papel en la vida cotidiana no solo para la comunicación al igual que es una gran herramienta para la ayuda de administración del tiempo o administrando cualquier otra cosa. Estas herramientas hacen la vida un poco mas sencilla.
+Ayudan en ciertos factores de la vida cotidiana, carreras de estudio como enfermería o algunas otras.
 
-Existen desarrolladores que tienen ya tiempo desarrollando este tipo de aplicaciones y con el tiempo han ido cada vez perfeccionando más y más estas.
+Existen un sin fin de aplicaciones las cuales ayudan en distintas formas pero una problemática que se a encontrado en la entrega de evidencia en la carrera de enfermería dentro de la Universidad Tecnológica de Tulancingo la cual es algo tediosa y muy sencilla de falsificar o extraviar como también presentan un gran desperdicio de hojas de papel.
 
-Algunas de las principales aplicaciones son las siguientes:
-* [Todoist](https://play.google.com/store/apps/details?id=com.todoist)
-* [Any.do](https://play.google.com/store/apps/details?id=com.anydo&hl=es)
-* [Remember the milk](https://play.google.com/store/apps/details?hl=es&id=com.rememberthemilk.MobileRTM)
-* [Google Calendar](https://play.google.com/store/apps/details?id=com.google.android.calendar&hl=es)
+En la actualidad distintas herramientas para llevar el control de los archivos o la documentación que se requiere para cualquier actividad hay aplicaciones como: 
 
-La mayoría de las aplicaciones de este tipo son gratis, con anuncios y por tal piden algún pago por quitar los anuncios u otorgar algunas características especiales de la aplicación en cuestión.
+-[Behance: ](https://www.behance.net/%E2%80%8E) La cual es una aplicación, que se puede tener tanto en las computadoras como en los diferentes dispositivos móviles para llevar un portafolio en el bolsillo y que permite estar en contacto con un gran potencial de negocios y clientes. Es una de las plataformas más utilizadas por los diseñadores estudiantes e independientes para subir su trabajo en línea. Ya que tiene características que no sólo permite a los diseñadores armar su portafolio en unos cuantos clics, sino que también tiene diversas funcionalidades de un sitio web en formato portátil. Un inconveniente es que sólo está disponible para iPhones.
 
-Los costos varia hasta los $200 MXN aproximadamente.
+-[FolioBook: ](https://itunes.apple.com/mx/app/foliobook-portafolio/id382451198?mt=8) Es una aplicación que te permite crear un portafolio de trabajo minimalista. La página de inicio se puede personalizar en cuanto a imágenes, vídeos y música. En términos de diseño, se puede acomodar las fotografías o demás archivos en forma horizontal o en forma vertical. Son muchas las opciones que ofrece para lograr el aspecto que se quiere lograr al estilo personalizado para poder mostrar tu esencia y estilo de diseño personal.
 
-Cada aplicación de estas ayudan de cierta manera a la vida en la actualidad cada agenda cuenta con sus pros y sus contras pero en similitud la mayoría no cuenta con alguna forma de ver el proceso ya sea de alguna o varias tareas agenda das en el día
-
-La metodología Kanban se basa en una serie de principios que la diferencian del resto de metodologías conocidas como:
-* Calidad garantizada. Todo lo que se hace debe salir bien a la primera, no hay margen de error. De aquí a que en Kanban no se premie la rapidez, sino la calidad final de las tareas realizadas. Esto se basa en el hecho que muchas veces cuesta más arreglarlo después que hacerlo bien a la primera.
-* Reducción del desperdicio. Kanban se basa en hacer solamente lo justo y necesario, pero hacerlo bien. Esto supone la reducción de todo aquello que es superficial o secundario (principio YAGNI).
-* Mejora continua. Kanban no es simplemente un método de gestión, sino también un sistema de mejora en el desarrollo de proyectos, según los objetivos a alcanzar.
-* Flexibilidad. Lo siguiente a realizar se decide del backlog (o tareas pendientes acumuladas), pudiéndose priorizar aquellas tareas entrantes según las necesidades del momento (capacidad de dar respuesta a tareas imprevistas).   
+A diferencia de otras aplicaciones se pretende que el administrador pueda revisar el progreso que de cada uno de los alumnos para tener una mejor control de los mismos  
